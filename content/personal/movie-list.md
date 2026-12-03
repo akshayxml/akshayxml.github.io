@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-11-23
+date: 2026-12-03
 tags: ["personal", "movies"]
 ---
 
@@ -42,3 +42,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Operation Olipporu (Short Film) | 10 November 2026 | Malayalam | 7.5/10 |
 | Tucker & Dale vs. Evil | 15 November 2026 | English | 6.5/10 |
 | Manichitrathazhu | 23 November 2026 | Malayalam | 8/10 |
+| Hail Mary | 03 December 2026 | Malayalam | 6.5/10 |
