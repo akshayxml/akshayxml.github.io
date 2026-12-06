@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-03
+date: 2026-12-06
 tags: ["personal", "movies"]
 ---
 
@@ -43,3 +43,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Tucker & Dale vs. Evil | 15 November 2026 | English | 6.5/10 |
 | Manichitrathazhu | 23 November 2026 | Malayalam | 8/10 |
 | Hail Mary | 03 December 2026 | Malayalam | 6.5/10 |
+| Scene | 06 December 2026 | Tamil | 5.5/10 |
