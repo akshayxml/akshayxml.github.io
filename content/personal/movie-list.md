@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-08
+date: 2026-12-11
 tags: ["personal", "movies"]
 ---
 
@@ -45,3 +45,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Hail Mary | 03 December 2026 | Malayalam | 6.5/10 |
 | Scene | 06 December 2026 | Tamil | 5.5/10 |
 | Joy Ride | 08 December 2026 | English | 7/10 |
+| Bouma | 11 December 2026 | Malayalam | 7.5/10 |
