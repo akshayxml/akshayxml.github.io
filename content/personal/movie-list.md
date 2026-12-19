@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-13
+date: 2026-12-19
 tags: ["personal", "movies"]
 ---
 
@@ -47,3 +47,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Joy Ride | 08 December 2026 | English | 7/10 |
 | Bouma | 11 December 2026 | Malayalam | 7.5/10 |
 | Nandanam | 13 December 2026 | Malayalam | 8/10 |
+| Orijinal | 19 December 2026 | Malayalam | 7.5/10 |
