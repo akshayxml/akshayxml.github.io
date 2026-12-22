@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-19
+date: 2026-12-22
 tags: ["personal", "movies"]
 ---
 
@@ -48,3 +48,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Bouma | 11 December 2026 | Malayalam | 7.5/10 |
 | Nandanam | 13 December 2026 | Malayalam | 8/10 |
 | Orijinal | 19 December 2026 | Malayalam | 7.5/10 |
+| I, Nobody | 22 December 2026 | Malayalam | 6/10 |
