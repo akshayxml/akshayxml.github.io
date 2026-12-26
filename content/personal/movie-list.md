@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-22
+date: 2026-12-26
 tags: ["personal", "movies"]
 ---
 
@@ -49,3 +49,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Nandanam | 13 December 2026 | Malayalam | 8/10 |
 | Orijinal | 19 December 2026 | Malayalam | 7.5/10 |
 | I, Nobody | 22 December 2026 | Malayalam | 6/10 |
+| Atimanoharam | 25 December 2026 | Malayalam | 6.5/10 |
