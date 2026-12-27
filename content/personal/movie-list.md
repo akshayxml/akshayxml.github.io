@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-26
+date: 2026-12-27
 tags: ["personal", "movies"]
 ---
 
@@ -50,3 +50,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Orijinal | 19 December 2026 | Malayalam | 7.5/10 |
 | I, Nobody | 22 December 2026 | Malayalam | 6/10 |
 | Atimanoharam | 25 December 2026 | Malayalam | 6.5/10 |
+| Baththa | 27 December 2026 | Tamil | 7.5/10 |
