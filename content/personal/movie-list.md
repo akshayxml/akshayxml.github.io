@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-27
+date: 2026-12-28
 tags: ["personal", "movies"]
 ---
 
@@ -51,3 +51,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | I, Nobody | 22 December 2026 | Malayalam | 6/10 |
 | Atimanoharam | 25 December 2026 | Malayalam | 6.5/10 |
 | Baththa | 27 December 2026 | Tamil | 7.5/10 |
+| Irandu Vaanam | 31 December 2026 | Tamil | 7/10 |
