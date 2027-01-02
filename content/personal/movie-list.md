@@ -1,6 +1,6 @@
 ---
 title: "The list of movies that I have watched"
-date: 2026-12-28
+date: 2027-01-01
 tags: ["personal", "movies"]
 ---
 
@@ -52,3 +52,4 @@ This is a list of all the movies that I have watched. I don't think it will ever
 | Atimanoharam | 25 December 2026 | Malayalam | 6.5/10 |
 | Baththa | 27 December 2026 | Tamil | 7.5/10 |
 | Irandu Vaanam | 31 December 2026 | Tamil | 7/10 |
+| The Hangover | 01 January 2026 | English | 8/10 |
